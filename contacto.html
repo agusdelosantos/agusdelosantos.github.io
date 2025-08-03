@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Contacto</title>
+</head>
+<body>
+    <header>
+        <h1>Agustina de los Santos</h1>
+        <nav>
+          <a href="index.html">Inicio</a>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="sobremi.html">Sobre mí</a>
+          <a class="active" href="contacto.html">Contacto</a>
+        </nav>
+      </header>
+
+      <main class="contenido">
+        <h2>Contactame</h2>
+
+        <form action="" method="post">
+
+            <p>
+              <label for="tematica">Temática:</label>
+              <select name="tematica">
+                <option>-- Elige un tema --</option>
+                <option>Consulta</option>
+                <option>Propuesta</option>
+                <option>Reporte</option>
+                <option>Otro</option>
+              </select>
+            </p>
+          
+            <p>
+              <label for="asunto">Asunto:</label>
+              <input type="text" name="asunto">
+            </p>
+          
+            <p>
+              <label for="cuerpo">Mensaje:</label>
+              <textarea name="cuerpo" rows="4" cols="30"></textarea>
+            </p>
+          
+            <p class="boton-enviar">
+              <input type="submit" value="Enviar">
+            </p>
+          </form>
+
+      </main>
+
+      <footer>
+        <p>© 2025 Agustina de los Santos</p>
+      </footer>
+</body>
+</html>
