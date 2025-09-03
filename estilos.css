@@ -23,6 +23,7 @@ body {
     color: var(--texto);
     margin: 0;
     padding: 0;
+    min-height: 100vh
   }
 
   .bold {
@@ -31,35 +32,85 @@ body {
 
 /*Menu*/
 
-  header {
-    background: linear-gradient(135deg, var(--texto), var(--titulos));
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-  }
-  
-  nav {
-    margin-top: 40px;
-  }
-  
-  nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    font-weight: bold;
-    transition: color 0.3s;
-    padding: 8px 12px;
-    border-radius: 5px;
-  }
-  
-  nav a:hover {
-    color: var(--titulos);
-  }
+header {
+  background: linear-gradient(135deg, var(--texto), var(--titulos));
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
 
-  .active {
-    background-color: var(--fondo);
-    color: var(--texto);
-  }
+header > nav {
+  margin-top: 40px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  color: var(--titulos);
+}
+
+.active {
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+.sidebar {
+  margin-top: 0px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  z-index: 999;
+  background: rgba(127, 98, 105, 0.645);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar a {
+  width: 90%;
+  padding: 15px 20px;
+  font-size: 18px;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.menu-button {
+  display: none;
+  margin-left: auto;
+}
+
+@media(max-width: 800px) {
+  .hideOnMobile { display: none; }
+  .menu-button { display: block; }
+}
+
+@media(max-width: 400px) {
+  .sidebar { width: 100%; }
+}
+
 
 /*Inicio*/
 
